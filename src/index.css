@@ -21,7 +21,7 @@
 }
 
 :root {
-  --primary: #32fd0a;
+  --primary: #084d6e;
   --primary-foreground: oklch(0.985 0.01 210);
   --error: #6e081a;
   --error-foreground: #ffffff;
